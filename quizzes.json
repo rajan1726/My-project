@@ -1,0 +1,63 @@
+{
+   "python": [
+     {
+       "question": "What is Python?",
+       "options": ["Language", "Snake", "Game", "IDE"],
+       "answer": "Language"
+     },
+     {
+       "question": "Which of these is not a core data type in Python?",
+       "options": ["List", "Dictionary", "Tuple", "Class"],
+       "answer": "Class"
+     },
+     {
+       "question": "What keyword is used to define a function in Python?",
+       "options": ["func", "def", "define", "function"],
+       "answer": "def"
+     }
+   ],
+   "web": [
+     {
+       "question": "What does HTML stand for?",
+       "options": [
+         "Hyper Text Markup Language",
+         "High Tool Machine Learning",
+         "Hyperlinks Text Machine Language",
+         "None"
+       ],
+       "answer": "Hyper Text Markup Language"
+     },
+     {
+       "question": "What does CSS stand for?",
+       "options": [
+         "Colorful Style Sheets",
+         "Computer Style Sheets",
+         "Cascading Style Sheets",
+         "Creative Style Sheets"
+       ],
+       "answer": "Cascading Style Sheets"
+     },
+     {
+       "question": "Which HTML tag is used to link an external CSS file?",
+       "options": ["<style>", "<link>", "<css>", "<script>"],
+       "answer": "<link>"
+     }
+   ],
+   "javascript": [
+     {
+       "question": "Which company developed JavaScript?",
+       "options": ["Netscape", "Microsoft", "Sun Microsystems", "Oracle"],
+       "answer": "Netscape"
+     },
+     {
+       "question": "Inside which HTML element do we put the JavaScript?",
+       "options": ["<scripting>", "<javascript>", "<js>", "<script>"],
+       "answer": "<script>"
+     },
+     {
+       "question": "How do you declare a JavaScript variable?",
+       "options": ["variable carName", "v carName", "var carName", "None of the above"],
+       "answer": "var carName"
+     }
+   ]
+}
